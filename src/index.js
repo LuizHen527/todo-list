@@ -1,4 +1,4 @@
-import { buildFieldPage, buildQuestPage, buildTodoList } from './modules/build-pages.js';
+import { buildQuestPage } from './modules/build-pages.js';
 import './styles.css';
 
 (function init(params) {
